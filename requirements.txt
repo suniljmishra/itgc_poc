@@ -1,0 +1,13 @@
+python-dotenv
+langchain-core
+langchain-openai
+boto3
+PyMuPDF
+pandas
+openpyxl
+Pillow
+streamlit
+python-docx # For reading docx files
+docx2pdf
+pypdf
+aws-textract
